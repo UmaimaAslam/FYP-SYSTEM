@@ -1,0 +1,50 @@
+Msg 207, Level 16, State 1, Server DESKTOP-2I70727\SQLEXPRESS, Line 142
+Invalid column name 'Result'.
+Msg 207, Level 16, State 1, Server DESKTOP-2I70727\SQLEXPRESS, Line 142
+Invalid column name 'Details'.
+Msg 207, Level 16, State 1, Server DESKTOP-2I70727\SQLEXPRESS, Line 142
+Invalid column name 'Result'.
+Msg 207, Level 16, State 1, Server DESKTOP-2I70727\SQLEXPRESS, Line 142
+Invalid column name 'Details'.
+TableName     Count      
+------------- -----------
+Users                   9
+Projects                0
+Feedbacks               0
+Analyses                0
+Notifications           0
+
+(5 rows affected)
+Info     
+---------
+Students:
+
+(1 rows affected)
+Name                                                                                                 Email                                                                                                StudentId                                          Department                                                                                          
+---------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------- -------------------------------------------------- ----------------------------------------------------------------------------------------------------
+
+(0 rows affected)
+Info        
+------------
+Supervisors:
+
+(1 rows affected)
+Name                                                                                                 Email                                                                                                Department                                                                                          
+---------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------
+Dr. Muhammad Ahmed                                                                                   dr.ahmed@bahria.edu.pk                                                                               Computer Science                                                                                    
+Dr. Ayesha Malik                                                                                     dr.ayesha@bahria.edu.pk                                                                              Software Engineering                                                                                
+Dr. Hassan Ali                                                                                       dr.hassan@bahria.edu.pk                                                                              Computer Science                                                                                    
+Dr. Fatima Zahra                                                                                     dr.fatima@bahria.edu.pk                                                                              Information Technology                                                                              
+Dr. Bilal Shahid                                                                                     dr.bilal@bahria.edu.pk                                                                               Artificial Intelligence                                                                             
+Umaima Aslam                                                                                         umaima1@gmail.com                                                                                    Software Engineering                                                                                
+
+(6 rows affected)
+Info     
+---------
+Projects:
+
+(1 rows affected)
+Title                                                                                                                                                                                                    Status                                             Student                                                                                              Supervisor                                                                                          
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------- ---------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------
+
+(0 rows affected)

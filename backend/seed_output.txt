@@ -1,0 +1,48 @@
+Changed database context to 'FypManagementDB'.
+
+(0 rows affected)
+
+(0 rows affected)
+
+(0 rows affected)
+
+(0 rows affected)
+
+(22 rows affected)
+Checking identity information: current identity value 'NULL'.
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+Checking identity information: current identity value 'NULL'.
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+Checking identity information: current identity value 'NULL'.
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+Checking identity information: current identity value 'NULL'.
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+Checking identity information: current identity value '34'.
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+Msg 207, Level 16, State 1, Server DESKTOP-2I70727\SQLEXPRESS, Line 41
+Invalid column name 'CreatedAt'.
+Msg 207, Level 16, State 1, Server DESKTOP-2I70727\SQLEXPRESS, Line 41
+Invalid column name 'CreatedAt'.
+TableName     RecordCount
+------------- -----------
+Users                   0
+Projects                0
+Feedbacks               0
+Analyses                0
+Notifications           0
+
+(5 rows affected)
+✅ Pakistani seed data inserted successfully!
+📊 Summary:
+   - 1 Admin (admin@comsats.edu.pk)
+   - 5 Supervisors
+   - 4 Clients (TechCorp, Systems Ltd, NADRA, Jazz)
+   - 12 Students (FA21-BCS, BSE, BIT, BAI)
+   - 12 Projects (Pakistani context)
+   - 9 Feedbacks
+   - 14 Analyses
+   - 12+ Notifications
+ 
+🔐 All users password: Password123
+ 
+✅ Ready to login and test the system!
